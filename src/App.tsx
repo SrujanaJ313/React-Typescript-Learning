@@ -1,9 +1,36 @@
 import "./App.css";
+import Greet from "./components/Greet";
+import Person from "./components/Person";
+import PersonList from "./components/PersonList";
 
+//When you hover the App function, it shows returning JSX element which is type inference
 function App() {
-  //When you hover the App function, it shows returning JSX element which is type inference
+  const personName = {
+    firstName: "Bruce",
+    lastName: "Wayne",
+  };
 
-  return <>APP</>;
+  const personNames = [
+    {
+      firstName: "Bruce",
+      lastName: "Wayne",
+    },
+    {
+      firstName: "Walter",
+      lastName: "Wayne",
+    },
+    {
+      firstName: "Jane",
+      lastName: "Wayne",
+    },
+  ];
+  return (
+    <>
+      <Greet name="Paul" messageCount={10} isLoggedIn={false} />
+      <Person name={personName} />
+      <PersonList name={personNames} />
+    </>
+  );
 }
 
 export default App;
