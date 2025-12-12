@@ -1,6 +1,6 @@
 type GreetProps = {
   name: string;
-  messageCount: number;
+  messageCount?: number;
   isLoggedIn: boolean;
 };
 
@@ -10,7 +10,7 @@ const Greet = (props: GreetProps) => {
       Hey {props.name}! You have {props.messageCount} new unread messages
     </div>
   ) : (
-    "Welcome Guest"
+    <h1>Welcome Guest {props.name}</h1>
   );
 };
 
