@@ -7,6 +7,7 @@ import "./App.css";
 // import Status from "./components/Status";
 // import { useState } from "react";
 import ColorChange from "./components/ColorChange";
+import Login from "./components/Login";
 
 //When you hover the App function, it shows returning JSX element which is type inference
 function App() {
@@ -40,7 +41,8 @@ function App() {
         <Heading>Oscar goes to Leaonardo Davinci!!!</Heading>
       </Oscar>
       <Greet name="Optional Props Defining with ?:" isLoggedIn={false} /> */}
-      <ColorChange />
+      {/* <ColorChange /> */}
+      <Login />
     </>
   );
 }
