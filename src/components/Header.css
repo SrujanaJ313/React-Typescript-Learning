@@ -1,0 +1,25 @@
+.header-container {
+  /* width: 100%; */
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: #1a1a1a;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .header-container {
+    padding: 0.75rem 1rem;
+  }
+
+  .header-logo {
+    height: 32px;
+  }
+}
